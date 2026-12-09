@@ -1,6 +1,12 @@
 import "./styles.css"
+import ImageCycler from "../ImageCycler"
 import Dice from "../Logos/Dice.jpg"
+import Dice_gif_1 from "../Gifs/Dice_gif_1.gif"
+import Dice_gif_2 from "../Gifs/Dice_gif_2.gif"
+import Dice_gif_3 from "../Gifs/Dice_gif_3.gif"
+import Sgif from "../Gifs/StenoGif.gif"
 import Key from "../Logos/Keyboard.jpg"
+import Steno_Key from "../Logos/Steno_Keyboard.png"
 import Shield from "../Logos/Shield.jpg"
 import KPZ from "../Logos/KPZ.png"
 import BZS from "../Logos/Bez_sys.png"
@@ -15,9 +21,12 @@ function Proj() {
                 <div className="innerCard3">
                     <div className="grid m-5 gap-5 max-[500px]:text-xs">
                         <h1 className="whitespace-pre-line text-2xl font-bold ">Dice Thrower</h1>
-                        <a href="https://github.com/PatrykZymelka/DiceThrowerFinal">
-                            <img className="border-2  border-primary hover:border-accent rounded-md hover:scale-[101%] duration-500" src={Dice} alt="Dice Thrower" />
-                        </a>
+                           <ImageCycler
+                                images={[Dice, Dice_gif_2, Dice_gif_1, Dice_gif_3]}
+                                alt="Dice Thrower"
+                                className="border-2 border-primary hover:border-accent rounded-md hover:scale-[101%] duration-500"
+                                accentClass="bg-green-400"
+                            /> 
                         <h1 className="whitespace-pre-line">Dice thrower device was created to simulate rolling multiple dice at once. Its main purpose is to fasten the process of rolling large amount of dice, to keep the game on pace. This device has the functionality of rolling multiple dice types at once which speeds up the game even more. It supports 7 different types of RPG dice: (D4, D6, D8, D10, D12, D20, D100). It is fully portable to be a great alternative for carrying multiple dice everywhere you go. It is powered by a single LiON rechargable battery which lasts for several hours of continuous use. You choose the dice with easy to use buttons and to obtain the results you need to shake the device as if you were rolling real dice. When you do so you will hear a short tune to know that you obtained the results.</h1>
                         <h1 className="whitespace-pre-line">STM32 Blackpill microcontroller was selected as the brains of the device. To display all the results at once an OLED display was used connected by I2C protocol to the MCU. In order to use physical movement as a trigger for rolling the dice, an accelerometer was used, connected by I2C protocol as well. Beacuse we used a LiON battery as the power source, I have added a step-down converter to regulate the voltage for the whole device, and protect it from any voltage spikes. The program was written in C in STM32Cube IDE. The case was designed in Autodesk Fusion 360 and printed on Bambu Lab A1 mini.</h1>
                         <h1 className="whitespace-pre-line">Used technologies: C, STM32 Microcontroller, STM32Cube IDE, PCB Design, CAD design</h1>
@@ -31,9 +40,12 @@ function Proj() {
                 <div className="innerCard3">
                     <div className="grid m-5 gap-5 max-[500px]:text-xs">
                         <h1 className="whitespace-pre-line text-3xl font-bold ">Wireless BLE Display Device</h1>
-                        <a href="https://github.com/PatrykZymelka/ESP32-Bluetooth-display-device">
-                            <img className="border-2 hover:border-green-600 border-green-500 rounded-md hover:scale-[101%] duration-500" src={BLE} alt="Bluetooth" />
-                        </a>
+                        <ImageCycler
+                                images={[BLE]}
+                                alt="Dice Thrower"
+                                className="border-2 border-primary hover:border-accent rounded-md hover:scale-[101%] duration-500"
+                                accentClass="bg-green-400"
+                            /> 
                         <h1 className="whitespace-pre-line ">This wireless, battery-powered device was designed to keep track of multiple values simultaneously during TTRPG sessions. It features two OLED displays and an 8 digit 7 segment display, allowing users to monitor several different values at once. Its main functionality is to receive and display data transmitted via Bluetooth Low Energy (BLE). Values displayed on the OLED screens and 7 segment display can be updated wirelessly through Bluetooth. Additionally, each 7-segment display has its own set of physical buttons, allowing users to manually increase or decrease the displayed values directly on the device.</h1>
                         <h1 className="whitespace-pre-line">The device is built around an ESP32 microcontroller, taking advantage of its integrated Bluetooth Low Energy capabilities for wireless communication. It is powered by a 3.7V LiPo battery connected to a dedicated charging circuit and a step-up voltage converter to provide the required operating voltage. The entire embedvded software implementation has been completed and is available through the GitHub link below.</h1>
                         <h1 className="whitespace-pre-line">Used Technologies: C, ESP32 Microcontroller, Bluetooth Low Energy (BLE), ESP-IDF, CAD design </h1>
@@ -49,9 +61,12 @@ function Proj() {
                 <div className="innerCard3">
                     <div className="grid m-5 gap-5 max-[500px]:text-xs">
                         <h1 className="whitespace-pre-line text-3xl font-bold ">Stenotype Keyboard</h1>
-                        <a href="https://github.com/PatrykZymelka/StenoKeyboard">
-                            <img className="border-2 hover:border-red-600 border-red-500 rounded-md hover:scale-[101%] duration-500" src={Key} alt="Steno Keyboard" />
-                        </a>
+                        <ImageCycler
+                                images={[Key, Steno_Key, Sgif]}
+                                alt="Dice Thrower"
+                                className="border-2 border-primary hover:border-accent rounded-md hover:scale-[101%] duration-500"
+                                accentClass="bg-red-400"
+                            /> 
                         <h1 className="whitespace-pre-line ">The goal of this project was to design and build a fully embedded stenotype keyboard using an STM32F411CEU6 BlackPill microcontroller. A stenotype keyboard enables high-speed typing using shorthand based on phonetics, allowing users to keep up with spoken conversation. The device was designed to function as a plug-and-play keyboard on any computer without requiring external drivers, using USB HID to emulate standard keyboard input. The project involved following development steps:</h1>
                         <h1 className="whitespace-pre-line">Designing a custom PCB to support the specialized stenotype key layout.</h1>
                         <h1 className="whitespace-pre-line">Creating and 3D printing a custom case for usability and durability.</h1>
@@ -62,6 +77,9 @@ function Proj() {
 
                         <a href="https://github.com/PatrykZymelka/StenoKeyboard" className="w-fit justify-self-center">
                             <button className="border-2 border-red-500 hover:border-red-400 rounded-md px-12 py-4 hover:scale-[105%] duration-500"><h1 className="whitespace-pre-line text-transparent bg-clip-text font-bold bg-gradient-to-l from-red-500 via-red-100 to-red-500 bg-300% animate-fgrad">Github Repository</h1></button>
+                        </a>
+                         <a href="https://github.com/PatrykZymelka/StenoKeyboard/blob/main/Steno%20Keyboard%20Engineering%20Thesis%20Patryk%20%C5%BByme%C5%82ka.pdf" className="w-fit justify-self-center">
+                            <button className="border-2 border-red-500 hover:border-red-400 rounded-md px-12 py-4 hover:scale-[105%] duration-500"><h1 className="whitespace-pre-line text-transparent bg-clip-text font-bold bg-gradient-to-l from-red-500 via-red-100 to-red-500 bg-300% animate-fgrad">Projects Bachelors thesis paper</h1></button>
                         </a>
                     </div>
                 </div>
